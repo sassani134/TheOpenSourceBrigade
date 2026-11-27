@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bspqb61jotosi"
-path="res://.godot/imported/espaceChantourneLogo00.png-d5b06b37bb9f190291d91f42d20bc27f.ctex"
+path="res://.godot/imported/OLDespaceChantourneLogo00.png-51ecdfd14243666a04dfbed66dbed84e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/espaceChantourneLogo00.png"
-dest_files=["res://.godot/imported/espaceChantourneLogo00.png-d5b06b37bb9f190291d91f42d20bc27f.ctex"]
+source_file="res://Assets/OLDespaceChantourneLogo00.png"
+dest_files=["res://.godot/imported/OLDespaceChantourneLogo00.png-51ecdfd14243666a04dfbed66dbed84e.ctex"]
 
 [params]
 

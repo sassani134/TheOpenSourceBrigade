@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4afec50fmv4e"
-path="res://.godot/imported/espaceChantourneLogo01.png-1a9036ed353a8bd44a07823eaa968952.ctex"
+uid="uid://clfmmxt02m866"
+path="res://.godot/imported/Espace_Chantourne_01.png-98cd4b3b7a11dbe11b5106ee8dfc4e4f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/espaceChantourneLogo01.png"
-dest_files=["res://.godot/imported/espaceChantourneLogo01.png-1a9036ed353a8bd44a07823eaa968952.ctex"]
+source_file="res://Assets/Espace_Chantourne_01.png"
+dest_files=["res://.godot/imported/Espace_Chantourne_01.png-98cd4b3b7a11dbe11b5106ee8dfc4e4f.ctex"]
 
 [params]
 
